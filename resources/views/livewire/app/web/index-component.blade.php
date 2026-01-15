@@ -1,0 +1,4 @@
+<div style="display: flex; justify-content: center; align-items: center; height: 95vh; text-align: center;">
+    <p>Index Page</p>
+</div>
+

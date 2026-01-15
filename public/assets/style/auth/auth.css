@@ -1,0 +1,11 @@
+@import '../shared/font.css';
+@import '../shared/form.css';
+
+@theme {
+    --shadow-auth-btn :0 4px 5px 0 rgba(0, 0, 0, 0.03);
+      --color-red:red;
+}
+
+a,button{
+    cursor: pointer;
+}

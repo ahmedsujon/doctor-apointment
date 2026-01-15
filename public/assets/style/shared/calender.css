@@ -1,0 +1,205 @@
+.calender_full_area {
+    margin-top: 16px;
+}
+
+/* Toolbar */
+.calender_full_area .fc-header-toolbar {
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 20px !important;
+}
+
+@media screen and (max-width: 767px) {
+    .calender_full_area .fc-header-toolbar {
+        flex-direction: column;
+        align-items: start;
+        margin-bottom: 16px !important;
+    }
+}
+
+.calender_full_area .fc-header-toolbar .fc-toolbar-chunk {
+    display: flex;
+    align-items: center;
+}
+
+.calender_full_area .fc-header-toolbar .fc-toolbar-chunk:nth-child(1) {
+    gap: 6px;
+}
+
+.calender_full_area .fc-header-toolbar .fc-toolbar-chunk:nth-child(1) .fc-button-group {
+    margin-left: 0;
+}
+
+@media screen and (max-width: 767px) {
+    .calender_full_area .fc-header-toolbar .fc-toolbar-chunk:nth-child(1) {
+        width: 100%;
+    }
+    .calender_full_area .fc-header-toolbar .fc-toolbar-chunk:nth-child(1) .fc-button-group {
+        flex: 1;
+    }
+    .calender_full_area .fc-header-toolbar .fc-toolbar-chunk:nth-child(1) .fc-button-group .fc-button {
+        max-width: 40px;
+    }
+}
+
+.calender_full_area .fc-header-toolbar .fc-toolbar-chunk:nth-child(3) {
+    padding: 4px;
+    border-radius: 8px;
+    background: #E2E8F0;
+}
+
+.calender_full_area .fc-header-toolbar .fc-toolbar-chunk:nth-child(3) .fc-button {
+    padding: 7px 10px;
+    border-radius: 4px;
+}
+
+@media (max-width: 768px) and (max-width: 1024px) {
+    .calender_full_area .fc-header-toolbar .fc-toolbar-chunk:nth-child(3) .fc-button {
+        padding: 6px 8px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .calender_full_area .fc-header-toolbar .fc-toolbar-chunk:nth-child(3) .fc-button {
+        padding: 4px 8px;
+        border-radius: 4px !important;
+    }
+}
+
+.calender_full_area .fc-header-toolbar .fc-toolbar-chunk:nth-child(3) .fc-button:hover {
+    background-color: white;
+}
+
+.calender_full_area .fc-header-toolbar .fc-toolbar-chunk:nth-child(3) .fc-button.fc-button-active {
+    font-weight: 700;
+    color: #1D6886;
+    pointer-events: none;
+    background-color: white;
+}
+
+.calender_full_area .fc-header-toolbar .fc-today-button {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    color: #011C28;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #E2E8F0;
+    background-color: transparent;
+}
+
+.calender_full_area .fc-header-toolbar .fc-today-button:hover {
+    background-color: rgb(236, 236, 236);
+}
+
+.calender_full_area .fc-header-toolbar .fc-myCustomButton-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    padding: 0 !important;
+    margin-left: 4px !important;
+    border: 1px solid #115069 !important;
+    background-color: transparent;
+}
+
+.calender_full_area .fc-header-toolbar .fc-myCustomButton-button:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.calender_full_area .fc-button-group {
+    gap: 4px;
+}
+
+.calender_full_area .fc-button-group .fc-button {
+    color: #011C28;
+    padding: 8px 10px;
+    border-radius: 8px !important;
+    background-color: transparent;
+    border: none;
+}
+
+@media (max-width: 768px) and (max-width: 1024px) {
+    .calender_full_area .fc-button-group .fc-button {
+        padding: 6px 8px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .calender_full_area .fc-button-group .fc-button {
+        padding: 4px 8px;
+        border-radius: 4px !important;
+    }
+}
+
+.calender_full_area .fc-button-group .fc-button:hover {
+    background-color: rgb(236, 236, 236);
+}
+
+.calender_full_area .fc-button-group .fc-button:focus {
+    color: #011C28;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.calender_full_area .fc-toolbar-title {
+    color: #011C28;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: normal;
+    margin-left: 0 !important;
+}
+
+@media screen and (max-width: 767px) {
+    .calender_full_area .fc-toolbar-title {
+        font-size: 16px;
+    }
+}
+
+/* Table Header */
+.calender_full_area .fc-view .fc-col-header-cell-cushion,
+.calender_full_area .fc-view .fc-daygrid-day-number {
+    color: #52525B;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+}
+
+.calender_full_area .fc-view .fc-scrollgrid {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.calender_full_area .fc-view .fc-scrollgrid,
+.calender_full_area .fc-view .fc-day {
+    border-color: #E2E8F0;
+}
+
+.calender_full_area .fc-view .fc-day {
+    padding: 10px;
+    background-color: var(--color-body);
+}
+
+@media screen and (max-width: 767px) {
+    .calender_full_area .fc-view .fc-day {
+        padding: 6px;
+    }
+}
+
+.calender_full_area .fc-view .fc-timegrid-axis {
+    background-color: var(--color-body);
+}
+
+.calender_full_area .fc-view .fc-event {
+    position: relative;
+    padding: 4px;
+    border-radius: 4px;
+    border-color: rgb(214, 214, 214);
+    background-color: rgba(228, 228, 228, 0.747);
+}

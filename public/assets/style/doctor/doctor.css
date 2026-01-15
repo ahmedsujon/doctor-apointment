@@ -1,0 +1,12 @@
+
+ 
+@import '../shared/font.css';
+@import '../shared/theme-config.css';
+@import "../shared/sidebar.css";
+@import '../shared/calender.css';
+@import '../shared/form.css';
+
+/* ApexChart zoom  */
+.apexcharts-toolbar{
+    top: -3px !important;
+}

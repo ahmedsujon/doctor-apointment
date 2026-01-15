@@ -1,0 +1,40 @@
+/* Convert the complex Tailwind arbitrary variants to normal CSS */
+
+/* Default state for mobile - sidebar visible when active */
+body.sidebar-active .sidebar_wrapper {
+    left: 0;
+}
+
+/* Desktop (lg: 1024px+) - sidebar hidden when active */
+@media (min-width: 1024px) {
+    body.sidebar-active .sidebar_wrapper {
+        left: calc(var(--sidebar-width) * -1);
+    }
+}
+
+/* Desktop (lg: 1024px+) - header full width when sidebar active */
+@media (min-width: 1024px) {
+    body.sidebar-active .header_wrapper {
+        left: 0;
+        width: 100%;
+    }
+}
+
+/* Desktop (lg: 1024px+) - main content margin when sidebar active */
+@media (min-width: 1024px) {
+    body.sidebar-active .main_content_wrapper {
+        margin-left: var(--main-content-outer-space);
+    }
+}
+
+/* Mobile only (max-lg: up to 1023px) - overlay visible when sidebar active */
+@media (max-width: 1023px) {
+    body.sidebar-active .sidebar_overlay {
+        display: block;
+    }
+}
+
+/* Sidebar Drodpwon Active Style  */
+.dropdown a:active {
+    background-color: inherit;
+}

@@ -1,0 +1,102 @@
+:root {
+  /* Fonts  */
+  --roboto: "Roboto", sans-serif;
+  /*Class: font-(family-name:--roboto) */
+
+  /* Space  */
+  --sidebar-width: 300px;
+  --sidebar-lg-width: 260px;
+  --header-height: 72px;
+  --header-height-max-lg: 57px;
+  --main-content-outer-space: 32px;
+  --main-content-outer-max-lg-space: 20px;
+  --main-content-outer-double-space: 64px;
+  --main-content-outer-max-lg-double-space: 40px;
+
+  /* Color  */
+  --color-primary: #1d6886;
+  --color-body: #f1f5f9;
+  --color-overlay: #ffffff96;
+  --color-ring: #4c95b2;
+  --color-input-border: #cbd5e1;
+
+  --color-custom: #4c95b233;
+
+  /* Space  */
+
+  /* Shadow  */
+  --box-shadow-md: 0 90px 25px 0 rgba(0, 0, 0, 0),
+    0 58px 23px 0 rgba(0, 0, 0, 0), 0 32px 19px 0 rgba(0, 0, 0, 0.02),
+    0 14px 14px 0 rgba(0, 0, 0, 0.03), 0 4px 8px 0 rgba(0, 0, 0, 0.03);
+  --box-shadow-lg: 0 7px 3px 0 rgba(0, 0, 0, 0), 0 4px 3px 0 rgba(0, 0, 0, 0),
+    0 2px 2px 0 rgba(0, 0, 0, 0.02), 0 1px 2px 0 rgba(0, 0, 0, 0.03),
+    0 0 1px 0 rgba(0, 0, 0, 0.03);
+  --box-shadow-sm: 0 3px 5px 0 rgba(30, 41, 59, 0.03);
+  --text-shadow-md: 0 44px 12px rgba(0, 0, 0, 0),
+    0 28px 11px rgba(0, 0, 0, 0.01), 0 16px 9px rgba(0, 0, 0, 0.03),
+    0 7px 7px rgba(0, 0, 0, 0.04), 0 2px 4px rgba(0, 0, 0, 0.05);
+
+  /* Some Class guide
+    Space
+    1.p-3 md:p-5 lg:p-6
+    
+    Fonts
+    1. class="text-sm md:text-base font-bold lg:font-black text-[#011C28]"
+    2. class="text-2xl lg:text-[28px] font-bold lg:font-black text-[#011C28] mt-3"
+    3.Page title:  class="text-xl lg:text-2xl font-bold lg:font-black text-[#27272A]"
+    4. class="text-xs md:text-sm font-medium text-[#011C28]"
+    5. class="text-base md:text-xl font-bold lg:font-black text-[#011C28]"
+    6.  class="text-base xl:text-lg font-bold text-[#011C28]"
+
+    Button:
+    5.active dislaed - transition-colors hover:bg-gray-300 [&.active]:bg-[var(--color-primary)] active [&.active]:text-white [&.active]:pointer-events-none   disabled:text-[#94A3B8] disabled:border disabled:border-[#E2E8F0] disabled:bg-transparent disabled:pointer-events-none
+        <div class="flex items-center justify-end gap-2">
+            <button
+              type="button"
+              class="flex items-center justify-center flex-wrap gap-1 px-3 lg:px-4 h-9 lg:h-11 rounded-md md:rounded-lg transition-colors text-black bg-[#E2E8F0] hover:bg-gray-300 disabled:bg-gray-400 disabled:text-black"
+            >
+              <span class="text-sm font-medium lg:font-bold"
+                >Send Invitation Link</span
+              >
+            </button>
+            <button
+              type="button"
+              class="flex items-center justify-center flex-wrap gap-1 px-3 lg:px-4 h-9 lg:h-11 rounded-md md:rounded-lg transition-colors text-white bg-[#115069] hover:bg-teal-700 disabled:bg-gray-400 disabled:text-black"
+            >
+                   <i
+                data-lucide="plus"
+                class="text-[#52525B] max-w-4 lg:max-w-5"
+              ></i>
+              <span class="text-sm font-medium lg:font-bold">Continue</span>
+            </button>
+          </div>
+
+    Immages:
+    6. margin: mt-5 lg:mt-6
+    7. icons:   class="max-w-5 md:max-w-6"
+    8.Size 56px: size-10 lg:size-12 xl:size-14
+
+    Color
+    1. bg-[#115069] hover:bg-teal-700"
+    
+    */
+
+  /*
+
+Breakpoint prefix	Minimum width	CSS
+sm	40rem (640px)	@media (width >= 40rem) { ... }
+md	48rem (768px)	@media (width >= 48rem) { ... }
+lg	64rem (1024px)	@media (width >= 64rem) { ... }
+xl	80rem (1280px)	@media (width >= 80rem) { ... }
+2xl	96rem (1536px)	@media (width >= 96rem) { ... }
+
+    */
+}
+
+a,
+button {
+  cursor: pointer;
+}
+:disabled {
+  pointer-events: none;
+}
